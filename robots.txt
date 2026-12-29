@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhaveet007.github.io/freelance/sitemap.xml
