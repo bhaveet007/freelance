@@ -1,0 +1,31 @@
+{
+  "name": "bhaveet-freelance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Bhaveet Kumar",
+  "scripts": {
+    "dev": "vite web",
+    "build": "vite build web && vite build web --ssr src/entry-server.tsx --outDir ../.scratch/ssr && node scripts/prerender.mjs",
+    "preview": "vite preview web",
+    "test": "node --test \"tests/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "letters": "node scripts/letters.mjs",
+    "og": "node scripts/og.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "fontkit": "^3.1.1",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
