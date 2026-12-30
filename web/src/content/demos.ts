@@ -36,7 +36,7 @@ export const demos: Demo[] = [
   {
     id: "answerdesk", title: "Answerdesk", kind: "AI support desk",
     problem: "Support answers the same questions all day, but you can’t let a bot make things up or issue refunds.",
-    tryFirst: "Draft a reply, approve the refund, then try to trick it into paying £500.",
+    tryFirst: "Draft a reply, approve the refund, then try to trick it into paying a refund it shouldn’t.",
     tech: "TypeScript, Node.js, hybrid search, MCP",
     url: demoUrl("answerdesk"), live: true, screenshot: "/shots/answerdesk.webp", alt: "A drafted reply with each claim joined to the policy line behind it",
   },
